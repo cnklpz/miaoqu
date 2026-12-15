@@ -1,0 +1,19 @@
+[
+  {"id": "s01_title", "kind": "card", "text": "我给我家猫做了个 App，叫「逗猫神器」"},
+  {"id": "s02_home", "kind": "clip", "text": "八种猎物，平板往地上一放，猫自己就能玩"},
+  {"id": "s03_mouse", "kind": "clip", "text": "老鼠贴着墙跑、钻洞、探头，拍中三次才算抓到"},
+  {"id": "s04_fish", "kind": "clip", "text": "拍一下水面会起涟漪，鱼会被吓得四散"},
+  {"id": "s05_laser", "kind": "clip", "text": "激光点用猫更敏感的蓝色，每轮最后掉一块零食，不让猫白忙"},
+  {"id": "s06_bug", "kind": "clip", "text": "还有虫子"},
+  {"id": "s07_butterfly", "kind": "clip", "text": "蝴蝶"},
+  {"id": "s08_bird", "kind": "clip", "text": "和小鸟，每种都有自己的脾气"},
+  {"id": "s09_feather", "kind": "clip", "text": "逗猫棒是真的绳子物理，主人还能按住拖着逗"},
+  {"id": "s10_yarn", "kind": "clip", "text": "毛线球会滚、会反弹，还拖着一根线"},
+  {"id": "s11_lock", "kind": "clip", "text": "猫怎么乱拍都退不出去，要长按左上角的锁两秒"},
+  {"id": "s12_rest", "kind": "clip", "text": "时间到了猎物会自己离场，告诉猫该歇会儿了"},
+  {"id": "s13_stats", "kind": "clip", "text": "每只猫的数据都记着，看看它最爱玩哪个"},
+  {"id": "s14_settings", "kind": "clip", "text": "速度可以自适应，猫抓得越多，猎物越机灵"},
+  {"id": "s14b_sketch", "kind": "clip", "text": "我还画了一套手绘风，在设置里一键切换"},
+  {"id": "s15_phone", "kind": "clip", "text": "手机也能玩，界面会自己适配"},
+  {"id": "s16_end", "kind": "card", "text": "代码开源在 GitHub，安装包在 Releases，欢迎带你家猫来试试"}
+]

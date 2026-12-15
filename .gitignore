@@ -1,0 +1,27 @@
+# 发布签名：绝不入库
+keys/
+*.jks
+*.keystore
+key.properties
+
+# 构建产物、安装包
+out/
+build/
+*.apk
+*.aab
+
+# 素材生成的中间目录（App 实际使用的在 app/assets/ 下）
+/assets/
+/assets_sketch/
+
+# 宣传视频：只保留脚本，素材和成片不入库
+video/.venv/
+video/clips/
+video/tts/
+video/build/
+video/*.log
+video/*.mp4
+
+# Python
+__pycache__/
+.venv/
