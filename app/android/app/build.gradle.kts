@@ -14,7 +14,7 @@ plugins {
 }
 
 android {
-    namespace = "com.miaoqu.miaoqu"
+    namespace = "net.klpz.miaoqu"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -43,7 +43,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.miaoqu.miaoqu"
+        applicationId = "net.klpz.miaoqu"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
